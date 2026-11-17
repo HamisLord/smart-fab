@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f0cee6ec-f9d7-440f-b0cf-73180e141415" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Record" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="feat/parser" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;HamisLord&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/HamisLord/smart-fab.git&quot;,
+    &quot;accountId&quot;: &quot;2058784b-3403-44ce-9723-fa843989946c&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3L6Fd0Ks4rwcnY14wbUqYUi3nHg" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "Application.Main.executor": "Run",
+    "JUnit.StlParserASCIITest.EmptyNormalTest.executor": "Run",
+    "JUnit.StlParserASCIITest.NanAndIsFinityTest.executor": "Run",
+    "JUnit.StlParserASCIITest.NanInputInVertex.executor": "Run",
+    "JUnit.StlParserASCIITest.emptyInputFileTest.executor": "Run",
+    "JUnit.StlParserASCIITest.executor": "Run",
+    "JUnit.StlParserASCIITest.lessThenNeededVerticesTest.executor": "Run",
+    "JUnit.StlParserASCIITest.parsesSingleTriangleFromFile.executor": "Run",
+    "JUnit.StlParserASCIITest.parsesSingleTriangleFromFileTest (1).executor": "Run",
+    "JUnit.StlParserASCIITest.parsesSingleTriangleFromFileTest.executor": "Run",
+    "JUnit.StlParserASCIITest.rightExceptionLineShowTest.executor": "Run",
+    "JUnit.StlParserASCIITest.toMuchCoordinatesReadingTest.executor": "Run",
+    "JUnit.StlParserASCIITest.verticesWithoutEndfacetAndNextVerticesAfterTest.executor": "Run",
+    "JUnit.StlParserASCIITest.verticesWithoutEndfacetAndWrongStructure.executor": "Run",
+    "JUnit.StlParserASCIITest.wrongTriangleVertexReadingTest.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/MSI/IdeaProjects/smart-fab/src/main/java/utilities",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\MSI\IdeaProjects\smart-fab\src\main\java\utilities" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\MSI\IdeaProjects\smart-fab\src\main\java\utilities" />
+      <recent name="C:\Users\MSI\IdeaProjects\smart-fab\src\main\resources" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.StlParserASCIITest">
+    <configuration name="StlParserASCIITest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="smart-fab" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dev.smartfab.parser.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="dev.smartfab.parser" />
+      <option name="MAIN_CLASS_NAME" value="dev.smartfab.parser.StlParserASCIITest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StlParserASCIITest.NanAndIsFinityTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="smart-fab" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dev.smartfab.parser.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="dev.smartfab.parser" />
+      <option name="MAIN_CLASS_NAME" value="dev.smartfab.parser.StlParserASCIITest" />
+      <option name="METHOD_NAME" value="NanAndIsFinityTest(java.nio.file.Path)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StlParserASCIITest.rightExceptionLineShowTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="smart-fab" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dev.smartfab.parser.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="dev.smartfab.parser" />
+      <option name="MAIN_CLASS_NAME" value="dev.smartfab.parser.StlParserASCIITest" />
+      <option name="METHOD_NAME" value="rightExceptionLineShowTest(java.nio.file.Path)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StlParserASCIITest.toMuchCoordinatesReadingTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="smart-fab" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dev.smartfab.parser.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="dev.smartfab.parser" />
+      <option name="MAIN_CLASS_NAME" value="dev.smartfab.parser.StlParserASCIITest" />
+      <option name="METHOD_NAME" value="toMuchCoordinatesReadingTest(java.nio.file.Path)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StlParserASCIITest.verticesWithoutEndfacetAndNextVerticesAfterTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="smart-fab" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dev.smartfab.parser.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="dev.smartfab.parser" />
+      <option name="MAIN_CLASS_NAME" value="dev.smartfab.parser.StlParserASCIITest" />
+      <option name="METHOD_NAME" value="verticesWithoutEndfacetAndNextVerticesAfterTest(java.nio.file.Path)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.StlParserASCIITest" />
+        <item itemvalue="JUnit.StlParserASCIITest.verticesWithoutEndfacetAndNextVerticesAfterTest" />
+        <item itemvalue="JUnit.StlParserASCIITest.NanAndIsFinityTest" />
+        <item itemvalue="JUnit.StlParserASCIITest.rightExceptionLineShowTest" />
+        <item itemvalue="JUnit.StlParserASCIITest.toMuchCoordinatesReadingTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.240" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.29346.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f0cee6ec-f9d7-440f-b0cf-73180e141415" name="Changes" comment="" />
+      <created>1792766694940</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792766694940</updated>
+      <workItem from="1793009158103" duration="9559000" />
+      <workItem from="1793087076117" duration="3534000" />
+      <workItem from="1793092763098" duration="82000" />
+      <workItem from="1793117313154" duration="511000" />
+      <workItem from="1793129258302" duration="6000" />
+      <workItem from="1793133810507" duration="199000" />
+      <workItem from="1793198945957" duration="232000" />
+      <workItem from="1793200708815" duration="985000" />
+      <workItem from="1793274322929" duration="7195000" />
+      <workItem from="1793433598756" duration="3182000" />
+      <workItem from="1793608558912" duration="86000" />
+      <workItem from="1793612392500" duration="1101000" />
+      <workItem from="1793869363331" duration="5260000" />
+      <workItem from="1794043627901" duration="2277000" />
+      <workItem from="1794226219098" duration="3178000" />
+      <workItem from="1794244185676" duration="8761000" />
+      <workItem from="1794307240862" duration="253000" />
+      <workItem from="1794937453109" duration="1909000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

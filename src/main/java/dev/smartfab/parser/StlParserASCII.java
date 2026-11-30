@@ -12,7 +12,7 @@ import java.util.List;
 import java.util.Locale;
 
 
-public class StlParserASCII {
+public class StlParserASCII implements Parser{
 
     private static final Logger log = LoggerFactory.getLogger(StlParserASCII.class);
 

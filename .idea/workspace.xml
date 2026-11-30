@@ -4,7 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f0cee6ec-f9d7-440f-b0cf-73180e141415" name="Changes" comment="" />
+    <list default="true" id="d5292a84-1bac-4c2e-9545-a46797e494b1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/dev/smartfab/service/VolumeCalculatorService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/standartBox.stl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/dev/smartfab/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/smartfab/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/dev/smartfab/parser/StlParserASCII.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/smartfab/parser/StlParserASCII.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -14,6 +23,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Record" />
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -72,14 +82,16 @@
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/MSI/IdeaProjects/smart-fab/src/main/java/utilities",
+    "last_opened_file_path": "C:/Users/MSI/IdeaProjects/smart-fab/src/main/resources",
     "nodejs_package_manager_path": "npm",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\MSI\IdeaProjects\smart-fab\src\main\resources" />
       <recent name="C:\Users\MSI\IdeaProjects\smart-fab\src\main\java\utilities" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
@@ -87,7 +99,20 @@
       <recent name="C:\Users\MSI\IdeaProjects\smart-fab\src\main\resources" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.StlParserASCIITest">
+  <component name="RunManager" selected="Application.App">
+    <configuration name="App" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="dev.smartfab.App" />
+      <module name="smart-fab" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dev.smartfab.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="StlParserASCIITest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="smart-fab" />
       <extension name="coverage">
@@ -135,22 +160,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StlParserASCIITest.toMuchCoordinatesReadingTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="smart-fab" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="dev.smartfab.parser.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="dev.smartfab.parser" />
-      <option name="MAIN_CLASS_NAME" value="dev.smartfab.parser.StlParserASCIITest" />
-      <option name="METHOD_NAME" value="toMuchCoordinatesReadingTest(java.nio.file.Path)" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="StlParserASCIITest.verticesWithoutEndfacetAndNextVerticesAfterTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="smart-fab" />
       <extension name="coverage">
@@ -169,11 +178,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.App" />
         <item itemvalue="JUnit.StlParserASCIITest" />
         <item itemvalue="JUnit.StlParserASCIITest.verticesWithoutEndfacetAndNextVerticesAfterTest" />
         <item itemvalue="JUnit.StlParserASCIITest.NanAndIsFinityTest" />
         <item itemvalue="JUnit.StlParserASCIITest.rightExceptionLineShowTest" />
-        <item itemvalue="JUnit.StlParserASCIITest.toMuchCoordinatesReadingTest" />
       </list>
     </recent_temporary>
   </component>
@@ -187,7 +196,7 @@
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="f0cee6ec-f9d7-440f-b0cf-73180e141415" name="Changes" comment="" />
+      <changelist id="d5292a84-1bac-4c2e-9545-a46797e494b1" name="Changes" comment="" />
       <created>1792766694940</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
@@ -210,10 +219,41 @@
       <workItem from="1794244185676" duration="8761000" />
       <workItem from="1794307240862" duration="253000" />
       <workItem from="1794937453109" duration="1909000" />
+      <workItem from="1795026717757" duration="57000" />
+      <workItem from="1795255926744" duration="6000" />
+      <workItem from="1795629776938" duration="703000" />
+      <workItem from="1795799362472" duration="7000" />
+      <workItem from="1795801532748" duration="1192000" />
+      <workItem from="1795857817465" duration="3018000" />
+      <workItem from="1795957772616" duration="3989000" />
+      <workItem from="1796053483755" duration="1345000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="feat/stl-model" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>

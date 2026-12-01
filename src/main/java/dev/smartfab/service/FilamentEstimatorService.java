@@ -5,6 +5,7 @@ import dev.smartfab.model.Triangle;
 
 import java.util.List;
 
+// считает уже конкретно затраты пластика конкретно на имеющейся тестовой модели, в будущем возможно добавление пользовательских настроек
 public class FilamentEstimatorService {
 
     // Bambu Studio 0.20 mm Standard for the P1S with a 0.4 mm nozzle and PLA Basic.

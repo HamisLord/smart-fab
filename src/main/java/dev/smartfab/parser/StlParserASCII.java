@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 
+// парсер для stl файлов в текстовом формате, делает расчеты в зависимости от того, что является первым словом в строке, чувствителен к битым файлам
 
 public class StlParserASCII implements Parser{
 

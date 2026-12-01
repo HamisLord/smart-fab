@@ -5,6 +5,7 @@ import dev.smartfab.model.Triangle;
 
 import java.util.List;
 
+// калькулятор объема модели
 public class VolumeCalculatorService {
 
     public double calculateVolume(List<Triangle> triangles) {

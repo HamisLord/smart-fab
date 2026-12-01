@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1016" viewBox="0 0 1280 1016" role="img" aria-labelledby="title description" xml:lang="ru">
+  <title id="title">План проекта Smart Fab</title>
+  <desc id="description">Учебный план первой консольной версии Smart Fab. Шесть этапов, пять рабочих дней и двадцать два часа.</desc>
+  <style>
+    text { font-family: 'Segoe UI', Arial, sans-serif; fill: #14283a; }
+    .title { font-size: 46px; font-weight: 700; }
+    .subtitle { font-size: 22px; fill: #38556e; }
+    .label { font-size: 17px; font-weight: 700; fill: #176557; }
+    .body { font-size: 19px; }
+    .header { font-size: 19px; font-weight: 700; fill: #ffffff; }
+    .step { font-size: 19px; font-weight: 650; }
+    .number { font-size: 15px; font-weight: 700; fill: #176557; }
+    .cell { font-size: 17px; }
+    .time { font-size: 17px; font-weight: 650; }
+    .muted { font-size: 17px; fill: #38556e; }
+  </style>
+  <rect width="1280" height="1016" fill="#ffffff"/>
+  <rect x="48" y="46" width="52" height="5" rx="2.5" fill="#176557"/>
+  <text x="48" y="103" class="title">План проекта Smart Fab</text>
+  <text x="48" y="139" class="subtitle">Первая консольная версия</text>
+  <rect x="48" y="167" width="1184" height="134" rx="12" fill="#edf6f3"/>
+  <text x="68" y="199" class="label">Цель</text>
+  <text x="68" y="226" class="body">По пути к файлу ASCII STL вывести объём модели в мм³ и оценку расхода PLA Basic для Bambu Lab P1S в граммах.</text>
+  <text x="68" y="258" class="label">Границы версии</text>
+  <text x="68" y="283" class="body">Замкнутая сетка в миллиметрах. Оценка охватывает детали без поддержек, каймы и продувки сопла.</text>
+  <rect x="48" y="327" width="1184" height="52" rx="8" fill="#1e3d52"/>
+  <text x="68" y="360" class="header">Этап</text>
+  <text x="327" y="360" class="header">Задачи</text>
+  <text x="820" y="360" class="header">Срок</text>
+  <text x="967" y="360" class="header">Ресурсы</text>
+  <rect x="48" y="380" width="1184" height="87" fill="#f3f7fa"/>
+    <path d="M48 467H1232" stroke="#d7e3eb"/>
+    <text x="68" y="411" class="number">01</text>
+    <text x="105" y="411" class="step">Требования</text>
+    <text x="327" y="411" class="cell">Определить сценарий запуска по пути к STL.</text>
+<text x="327" y="435" class="cell">Зафиксировать вход в мм и вывод в мм³ и г.</text>
+    <text x="820" y="411" class="time">День 1</text>
+    <text x="820" y="435" class="muted">2 часа</text>
+    <text x="967" y="405" class="cell">Условия задания,</text>
+<text x="967" y="427" class="cell">образцы ASCII STL</text>
+<rect x="48" y="467" width="1184" height="87" fill="#ffffff"/>
+    <path d="M48 554H1232" stroke="#d7e3eb"/>
+    <text x="68" y="498" class="number">02</text>
+    <text x="105" y="498" class="step">Проектирование</text>
+    <text x="327" y="498" class="cell">Разделить чтение STL, расчёт объёма</text>
+<text x="327" y="522" class="cell">и оценку массы. Определить модель треугольника.</text>
+    <text x="820" y="498" class="time">День 1</text>
+    <text x="820" y="522" class="muted">3 часа</text>
+    <text x="967" y="492" class="cell">Java 21, IntelliJ IDEA,</text>
+<text x="967" y="514" class="cell">формат ASCII STL</text>
+<rect x="48" y="554" width="1184" height="87" fill="#f3f7fa"/>
+    <path d="M48 641H1232" stroke="#d7e3eb"/>
+    <text x="68" y="585" class="number">03</text>
+    <text x="105" y="585" class="step">Чтение STL</text>
+    <text x="327" y="585" class="cell">Реализовать разбор граней и координат.</text>
+<text x="327" y="609" class="cell">Проверить синтаксис файла и обработку ошибок.</text>
+    <text x="820" y="585" class="time">День 2</text>
+    <text x="820" y="609" class="muted">5 часов</text>
+    <text x="967" y="579" class="cell">Java I/O, Maven,</text>
+<text x="967" y="601" class="cell">корректный и ошибочный STL</text>
+<rect x="48" y="641" width="1184" height="87" fill="#ffffff"/>
+    <path d="M48 728H1232" stroke="#d7e3eb"/>
+    <text x="68" y="672" class="number">04</text>
+    <text x="105" y="672" class="step">Расчёт и консоль</text>
+    <text x="327" y="672" class="cell">Вычислить объём замкнутой сетки. Оценить массу</text>
+<text x="327" y="696" class="cell">по плотности, стенкам и заполнению. Вывести результат.</text>
+    <text x="820" y="672" class="time">День 3</text>
+    <text x="820" y="696" class="muted">5 часов</text>
+    <text x="967" y="666" class="cell">Java 21, геометрия,</text>
+<text x="967" y="688" class="cell">профиль Bambu Studio,</text>
+<text x="967" y="710" class="cell">паспорт PLA Basic</text>
+<rect x="48" y="728" width="1184" height="87" fill="#f3f7fa"/>
+    <path d="M48 815H1232" stroke="#d7e3eb"/>
+    <text x="68" y="759" class="number">05</text>
+    <text x="105" y="759" class="step">Тестирование</text>
+    <text x="327" y="759" class="cell">Прогнать тесты парсера. Проверить коробку</text>
+<text x="327" y="783" class="cell">2 × 3 × 4 мм, пустую модель и запуск на контейнере.</text>
+    <text x="820" y="759" class="time">День 4</text>
+    <text x="820" y="783" class="muted">4 часа</text>
+    <text x="967" y="753" class="cell">JUnit 5, Maven, STL коробки</text>
+<text x="967" y="775" class="cell">и ASCII-копия контейнера</text>
+<rect x="48" y="815" width="1184" height="87" fill="#ffffff"/>
+    <path d="M48 902H1232" stroke="#d7e3eb"/>
+    <text x="68" y="846" class="number">06</text>
+    <text x="105" y="846" class="step">Документация</text>
+    <text x="327" y="846" class="cell">Описать запуск, пример вывода и ограничения</text>
+<text x="327" y="870" class="cell">в README. Зафиксировать первую версию в Git.</text>
+    <text x="820" y="846" class="time">День 5</text>
+    <text x="820" y="870" class="muted">3 часа</text>
+    <text x="967" y="840" class="cell">README.md, Git,</text>
+<text x="967" y="862" class="cell">пример консольного вывода</text>
+  <text x="48" y="944" class="label">Итого 22 часа за 5 рабочих дней</text>
+  <text x="48" y="973" class="muted">Сроки указаны от начала работ. Парсер и расчёт проверяются до оформления инструкции по запуску.</text>
+</svg>

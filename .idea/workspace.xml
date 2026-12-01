@@ -5,14 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d5292a84-1bac-4c2e-9545-a46797e494b1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/dev/smartfab/service/VolumeCalculatorService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/standartBox.stl" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/dev/smartfab/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/smartfab/App.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/dev/smartfab/parser/StlParserASCII.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/smartfab/parser/StlParserASCII.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -226,7 +219,7 @@
       <workItem from="1795801532748" duration="1192000" />
       <workItem from="1795857817465" duration="3018000" />
       <workItem from="1795957772616" duration="3989000" />
-      <workItem from="1796053483755" duration="1345000" />
+      <workItem from="1796053483755" duration="2055000" />
     </task>
     <servers />
   </component>
